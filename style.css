@@ -1,0 +1,23 @@
+body{
+    background-image: url(../2/jumpmanrotation-20240923-0004.jpg);
+    background-attachment: scroll;}
+.c{ 
+    color: rgb(0, 0, 0);
+    font-size: large;
+    text-decoration-line: underline;
+    text-decoration-color: blue;
+text-underline-position: below;}
+.shoes{ 
+    display: flex;
+    color: rgb(150, 88, 44);
+    font-size: large;
+    width: 400px;
+    height: 400px;}
+.abb{ color: blanchedalmond;
+   background-color: rgb(80, 44, 44);
+   background-position: left;}
+.classm h1{
+    background-color: rgb(29, 29, 32);
+    border-style: dashed; 
+    border-width: 1px;
+    color: rgb(228, 159, 11);}
